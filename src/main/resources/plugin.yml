@@ -1,0 +1,27 @@
+name: VoidIPrank
+version: 1.0
+description: A spooky prank plugin for Minecraft
+main: me.yourname.voidiprank.VoidIPrank
+api-version: '1.20'
+
+commands:
+  voidi:
+    description: Triggers the full VOID I, II, III event sequence
+    usage: /voidi
+  v1:
+    description: Triggers ONLY Phase 1 instantly
+    usage: /v1
+  v2:
+    description: Triggers ONLY Phase 2 instantly
+    usage: /v2
+  v3:
+    description: Triggers ONLY Phase 3 instantly
+    usage: /v3
+  vstop:
+    description: Stops all active freeze and blindness effects
+    usage: /vstop
+
+permissions:
+  voidiprank.use:
+    description: Permission to use commands
+    default: false
